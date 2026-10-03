@@ -7,7 +7,7 @@
 - [Configuration](Configuration)
 - [Content](Content)
 - [Theming](Theming)
-- [Removing features](Removing-Features)
+- [Features](Features)
 
 **Shipping it**
 
