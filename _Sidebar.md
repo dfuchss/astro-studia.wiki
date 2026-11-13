@@ -13,6 +13,7 @@
 
 - [Deploying](Deploying)
 - [Verification](Verification)
+- [Updating](Updating)
 
 **Understanding it**
 
